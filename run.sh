@@ -1,0 +1,1 @@
+semgrep scan --config overlay_check.yml ../../../../../app/src/main/res/xml/activity_vulnerable_login.xml > output.txt

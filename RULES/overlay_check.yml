@@ -1,0 +1,10 @@
+rules:
+  - id: android-missing-filterTouchesWhenObscured
+    severity: WARNING
+    message: |
+      Missing `android:filterTouchesWhenObscured="true"` in layout XML.
+    languages: [xml]
+    pattern-regex: |
+      (?s)<[^>]*(EditText|Button|View|TextView|ImageButton|CheckBox|RadioButton|Spinner)[^>]*>
+    pattern-not-regex: |
+      android:filterTouchesWhenObscured\s*=\s*"(true|True|TRUE)"
